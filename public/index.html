@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanban de Atividades</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <h1>RADIC</h1>
+      <p>Radar de atividades da UCIC</p>
+    </header>
+
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-board="contratacoes">Contratações</button>
+      <button class="tab" data-board="atividades_internas">Atividades Internas</button>
+      <button class="new-activity-btn" id="newActivityBtn">+ Nova atividade</button>
+    </div>
+
+    <div class="board" id="board">
+      <div class="column" data-status="nao_iniciada">
+        <div class="column-header">
+          <span class="dot dot-not-started"></span>
+          <h2>Não Iniciada</h2>
+          <span class="count" id="count-nao_iniciada">0</span>
+        </div>
+        <div class="column-body" id="col-nao_iniciada" data-status="nao_iniciada"></div>
+      </div>
+
+      <div class="column" data-status="fazendo">
+        <div class="column-header">
+          <span class="dot dot-doing"></span>
+          <h2>Fazendo</h2>
+          <span class="count" id="count-fazendo">0</span>
+        </div>
+        <div class="column-body" id="col-fazendo" data-status="fazendo"></div>
+      </div>
+
+      <div class="column" data-status="concluida">
+        <div class="column-header">
+          <span class="dot dot-done"></span>
+          <h2>Concluída</h2>
+          <span class="count" id="count-concluida">0</span>
+        </div>
+        <div class="column-body" id="col-concluida" data-status="concluida"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal de nova atividade / edição -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <h3 id="modalTitle">Nova atividade</h3>
+      <form id="activityForm">
+        <input type="hidden" id="activityId" />
+
+        <label>Título
+          <input type="text" id="fieldTitle" required />
+        </label>
+
+        <label>Descrição
+          <textarea id="fieldDescription" rows="3"></textarea>
+        </label>
+
+        <label>Responsável
+          <input type="text" id="fieldAssignee" placeholder="Nome (opcional)" />
+        </label>
+
+        <label>Prazo (deixe em branco se não houver)
+          <input type="date" id="fieldDueDate" />
+        </label>
+
+        <label>Prioridade
+          <select id="fieldPriority">
+            <option value="auto">Automática (pela data)</option>
+            <option value="normal">Normal</option>
+            <option value="importante">Importante</option>
+            <option value="urgente">Urgente</option>
+          </select>
+        </label>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" id="deleteBtn" style="display:none">Excluir</button>
+          <div class="modal-actions-right">
+            <button type="button" class="btn-secondary" id="cancelBtn">Cancelar</button>
+            <button type="submit" class="btn-primary">Salvar</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

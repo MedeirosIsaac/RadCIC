@@ -1,0 +1,67 @@
+[
+  {
+    "id": "826c97a0-62b1-48ac-9576-a531c10d120f",
+    "title": "EXPOLajes",
+    "description": "",
+    "board": "contratacoes",
+    "status": "nao_iniciada",
+    "dueDate": "2026-08-06",
+    "manualPriority": null,
+    "assigneeName": "Isaac",
+    "position": 1,
+    "createdAt": "2026-08-03T11:05:27.066Z",
+    "updatedAt": "2026-08-03T11:30:51.104Z"
+  },
+  {
+    "id": "d4905baf-2022-488c-b32d-cd2d7d1cce49",
+    "title": "Assinar contrato - novo estagiário",
+    "description": "",
+    "board": "contratacoes",
+    "status": "nao_iniciada",
+    "dueDate": "2026-08-04T11:05:27.062Z",
+    "manualPriority": null,
+    "assigneeName": "João Souza",
+    "position": 2,
+    "createdAt": "2026-08-03T11:05:27.067Z",
+    "updatedAt": "2026-08-25T13:05:11.951Z"
+  },
+  {
+    "id": "7d380b36-b734-4e05-94e9-e2a741300a78",
+    "title": "Onboarding concluído - Time de Vendas",
+    "description": "",
+    "board": "contratacoes",
+    "status": "concluida",
+    "dueDate": "2026-08-01T11:05:27.062Z",
+    "manualPriority": null,
+    "assigneeName": null,
+    "position": 3,
+    "createdAt": "2026-08-03T11:05:27.067Z",
+    "updatedAt": "2026-08-03T11:05:27.067Z"
+  },
+  {
+    "id": "71a9dd21-f20e-4aa0-987c-4bec3ba211a4",
+    "title": "Atualizar política interna de home office",
+    "description": "",
+    "board": "atividades_internas",
+    "status": "nao_iniciada",
+    "dueDate": null,
+    "manualPriority": null,
+    "assigneeName": null,
+    "position": 0,
+    "createdAt": "2026-08-03T11:05:27.067Z",
+    "updatedAt": "2026-08-03T11:05:27.067Z"
+  },
+  {
+    "id": "0f1cccaa-6e05-4123-9172-208e2bf48ea4",
+    "title": "Revisão do plano de benefícios",
+    "description": "",
+    "board": "atividades_internas",
+    "status": "fazendo",
+    "dueDate": "2026-08-10T11:05:27.062Z",
+    "manualPriority": null,
+    "assigneeName": null,
+    "position": 1,
+    "createdAt": "2026-08-03T11:05:27.068Z",
+    "updatedAt": "2026-08-03T11:05:27.068Z"
+  }
+]
